@@ -101,6 +101,4 @@ npm run build:web
 
 ## Final hand-in
 
-The [original Phase 1 proposal](docs/phase-1-proposal.md) is preserved alongside the Phase 2 source. The original README referenced proposal and wireframe folders, but those folders were not present in the Phase 1 repository. Use the repository history to record meaningful work and state your actual individual contribution in the README and video. Add the final project ZIP and repository URL to the applicable D2L submission.
-
-For the required video of up to 15 minutes, introduce yourself and the target user, explain the app's purpose, and show the full three-screen flow on a phone. Show a second run after stopping and restarting the app. Show at least one recovery case and explain the API provider change, a development challenge, and how you handled it.
+The [original Phase 1 proposal](docs/phase-1-proposal.md) is preserved alongside the Phase 2 source. The original README referenced proposal and wireframe folders, but those folders were not present in the Phase 1 repository.
